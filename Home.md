@@ -1,16 +1,16 @@
 # Classroom Setup
 ## Software
-+ColdFusion 9.02 (local server configuration, all features except .NET services)
-+Dreamweaver 6.5 (with lorem & more extension)
-+Sublime Text (w/ package control and cfml language plugin)
-+Google Chrome
-+FireFox (w/ developer toolbar & firebug)
-+winmerge
-+git
-+tortoise svn
-+mysql DB & Workbench
-++Include mySQL command line utilities
-++Install Employees Sample Database
++ ColdFusion 9.02 (local server configuration, all features except .NET services)
++ Dreamweaver 6.5 (with lorem & more extension)
++ Sublime Text (w/ package control and cfml language plugin)
++ Google Chrome
++ FireFox (w/ developer toolbar & firebug)
++ winmerge
++ git
++ tortoise svn
++ mysql DB & Workbench
+++ Include mySQL command line utilities
+++ Install Employees Sample Database
 
 ##Installation Instructions
 +Install all software (above)
