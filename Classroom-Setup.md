@@ -1,4 +1,3 @@
-# Classroom Setup
 ## Software
 + ColdFusion 9.02 (local server configuration, all features except .NET services)
 + Dreamweaver 6.5 (with lorem & more extension)
