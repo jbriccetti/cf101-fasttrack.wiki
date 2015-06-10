@@ -14,8 +14,8 @@
 ## Installation Instructions
 + Install all software (above)
 + Install sample database
-++ Visit https://launchpad.net/test-db/+download
-++ Download employees-db-full-1.0.6 tar file
-++ Follow instructions to un-tar and install https://dev.mysql.com/doc/employee/en/employees-installation.html
-+++ Note you may need to add mysql command line to your path variable: (mac) export PATH=$PATH:/usr/local/mysql/bin/
-+++ Step 3 reads: mysql -t < employees.sql add -u root -p so you can specify the user and password for your root account
++ Visit https://launchpad.net/test-db/+download
++ Download employees-db-full-1.0.6 tar file
++ Follow instructions to un-tar and install https://dev.mysql.com/doc/employee/en/employees-installation.html
++ Note you may need to add mysql command line to your path variable: (mac) export PATH=$PATH:/usr/local/mysql/bin/
++ Step 3 reads: mysql -t < employees.sql add -u root -p so you can specify the user and password for your root account
