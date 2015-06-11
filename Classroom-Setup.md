@@ -10,6 +10,7 @@
 + Mysql DB & Workbench
 ++ Include mySQL command line utilities
 ++ Install Employees Sample Database
+Hey Jon
 
 ## Installation Instructions
 + Install all software (above)
