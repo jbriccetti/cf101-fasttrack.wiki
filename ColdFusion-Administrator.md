@@ -1,5 +1,5 @@
 <div id="content_main">
-                    <h2 style="color:#333333">Introducing the ColdFusion Administrator</h2> 
+                    
                     <div class="code"><ul class="ulspace">
   <li><a target="_blank" href="http://help.adobe.com/en_US/ColdFusion/9.0/Admin/WSc3ff6d0ea77859461172e0811cbf3638e6-7ffc.html">Server Settings section</a></li>
   <li><a target="_blank" href="http://help.adobe.com/en_US/ColdFusion/9.0/Admin/WSc3ff6d0ea77859461172e0811cbf3638e6-7fe9.html">Data &amp; Services section</a></li>
