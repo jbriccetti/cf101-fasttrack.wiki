@@ -11,7 +11,7 @@
 </pre> 
 
 <p class="codelabel">ColdFusion Code Example</p>
-<code>&lt;cfoutput query="qryUser"&gt;
-  #qryUser.firstname#
+<pre>&lt;cfoutput query="qusers"&gt;
+  #qusers.firstname#
 &lt;/cfoutput&gt;
-</code> </div></div>
+</pre> </div></div>
