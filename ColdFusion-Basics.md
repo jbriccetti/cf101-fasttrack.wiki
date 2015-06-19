@@ -15,11 +15,11 @@ The Four Main Data Types: lists, arrays, structures and queries
 
 CF Array
 <pre>&lt;
-<!--- Make an array ---> 
-<cfset MyNewArray = ArrayNew(1)> 
-<!--- set some elements ---> 
-<cfset MyNewArray[1] = "element one"> 
-<cfset MyNewArray[2] = "element two"> 
-<cfset MyNewArray[3] = "element three"> 
-&gt;</pre
+&lt;!--- Make an array ---&gt; 
+<cfset MyNewArray = ArrayNew(1)&gt;  
+<!--- set some elements ---&gt;  
+<cfset MyNewArray[1] = "element one"&gt;  
+<cfset MyNewArray[2] = "element two"&gt; 
+<cfset MyNewArray[3] = "element three"&gt;  
+&gt;</pre>
 control structures (ifs and loops)
