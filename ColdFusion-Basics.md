@@ -67,4 +67,12 @@ lte : less than or equal to
 gt : greater than  
 gte : greater than or equal to
 
+CF If Loop
+<pre>
+&lt;cfset band = "Pearl Jam"&gt;	
+&lt;cfif band eq "Pearl Jam"&gt;
+ 		 Rock On Dude
+&lt;/cfif&gt;
+</pre>
+
 control structures (ifs and loops)
