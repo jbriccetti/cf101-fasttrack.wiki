@@ -17,6 +17,11 @@ CF Lists
 <pre>
 &lt;!--- Make a List ---&gt; 
 &lt;cfset coldfusion_list = "Joe,Bob,Henry"&gt;
+
+&lt;!--- Output List in Loop ---&gt; 
+&lt;cfloop list="#coldfusion_list#" index="i"&gt;
+   &lt;cfoutput&gt; #i# &lt;br /&gt;&lt;/cfoutput&gt;
+&lt;/cfloop>
 </pre>
 
 CF Array
@@ -31,7 +36,7 @@ CF Array
 
 &lt;!--- output array ---&gt;  
 &lt;cfoutput&gt;
-&lt;p&gt;Contents: #ArrayToList(MyNewArray)# 
+&lt;p&gt;Contents: #ArrayToList(MyNewArray)#&lt;/p&gt; 
 &lt;/cfoutput&gt;
 </pre>
 
