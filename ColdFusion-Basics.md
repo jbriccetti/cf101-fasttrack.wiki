@@ -60,8 +60,8 @@ FROM art
 
 Operation Values
 
-eq : equals
-deq : does not equal
+eq : equals  
+deq : does not equal 
 lt : less than
 lte : less than or equal to
 gt : greater than
