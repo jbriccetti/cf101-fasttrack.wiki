@@ -42,6 +42,7 @@ CF Array
 
 Structures
 <pre>
+&lt;--- Create a Structure ---&gt;
 </pre
 
 Queries
