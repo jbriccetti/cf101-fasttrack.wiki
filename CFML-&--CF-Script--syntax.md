@@ -12,3 +12,14 @@ ColdFusion Code Example
   #qusers.firstname#
 &lt;/cfoutput&gt;
 </pre>
+
+ColdFusion supports (2) version of code format. CFML (ColdFusion Markup Language) and CFScript (a more traditional ECMA scripting format like other programming languages.
+
+Setting a variable in CFML
+<pre>&lt;cfset var1 = "hello world" &gt;
+</pre>
+Setting a variable in CFscript
+<pre>&lt;cfscript&gt;
+ var1 = "hello world";
+&lt;/cfscript&gt;
+</pre>
