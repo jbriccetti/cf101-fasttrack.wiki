@@ -11,5 +11,15 @@ Cfdump (dump the cgi scope)
 </pre>
 CF Datatypes: CF is a typeless environment. This means datatypes are determined at runtime.
  
-lists, arrays, structures and queries
+The Four Main Data Types: lists, arrays, structures and queries
+
+CF Array
+<pre>&lt;
+<!--- Make an array ---> 
+<cfset MyNewArray = ArrayNew(1)> 
+<!--- set some elements ---> 
+<cfset MyNewArray[1] = "element one"> 
+<cfset MyNewArray[2] = "element two"> 
+<cfset MyNewArray[3] = "element three"> 
+&gt;</pre
 control structures (ifs and loops)
