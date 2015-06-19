@@ -6,8 +6,9 @@ Setting a variable in CFscript
  var1 = "hello world";
 &lt;/cfscript&gt;
 </pre>
-
-cfdump (dump the cgi scope)
+Cfdump (dump the cgi scope)
+<pre>&lt;cfdump var = "example"&gt;
+</pre>
 datatypes (cf is "typeless")
 lists, arrays, structures and queries
 control structures (ifs and loops)
