@@ -14,12 +14,13 @@ CF Datatypes: CF is a typeless environment. This means datatypes are determined 
 The Four Main Data Types: lists, arrays, structures and queries
 
 CF Array
-<pre>&lt;
+<pre>
 &lt;!--- Make an array ---&gt; 
-<cfset MyNewArray = ArrayNew(1)&gt;  
-<!--- set some elements ---&gt;  
-<cfset MyNewArray[1] = "element one"&gt;  
-<cfset MyNewArray[2] = "element two"&gt; 
-<cfset MyNewArray[3] = "element three"&gt;  
-&gt;</pre>
+&lt;cfset MyNewArray = ArrayNew(1)&gt;  
+&lt;!--- set some elements ---&gt;  
+&lt;cfset MyNewArray[1] = "element one"&gt;  
+&lt;cfset MyNewArray[2] = "element two"&gt; 
+&lt;cfset MyNewArray[3] = "element three"&gt;  
+</pre>
+
 control structures (ifs and loops)
