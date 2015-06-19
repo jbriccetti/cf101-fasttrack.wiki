@@ -21,6 +21,11 @@ CF Array
 &lt;cfset MyNewArray[1] = "element one"&gt;  
 &lt;cfset MyNewArray[2] = "element two"&gt; 
 &lt;cfset MyNewArray[3] = "element three"&gt;  
+
+&lt;!--- output array ---&gt;  
+&lt;cfoutput&gt;
+&lt;p&gt;Contents: #ArrayToList(MyNewArray)# 
+&lt;/cfoutput&gt;
 </pre>
 
 control structures (ifs and loops)
