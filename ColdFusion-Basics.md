@@ -41,6 +41,19 @@ CF Array
 </pre>
 
 Structures
+<pre>
+</pre
 
 Queries
+<pre>
+&lt;--- make a query on the datasource ---&gt;
+&lt;cfquery name="qdetails" datasource="cfartgallery"&gt;
+SELECT *
+FROM art
+&lt;/cfquery&gt;
+
+&lt;--- dump data to display ---&gt;
+&lt;cfdump var="#qdetails#" /&gt;
+</pre>
+
 control structures (ifs and loops)
