@@ -86,15 +86,16 @@ Else Statement
 </pre>
 
 Index Loop
+
 An index loop is a loop that continues for a specified number of times.
 <pre>
 &lt;cfloop from="1" to="5" index="i"&gt;
   		&lt;cfoutput&gt;[#i#]&lt;/cfoutput&gt;
 &lt;/cfloop&gt;
 </pre>
-control structures (ifs and loops)
 
 Conditional Loop
+
 A conditional loop is a loop that executes while a condition is true.You use the condition attribute to specify the condition to use.
 <pre>
 &lt;cfset myVar=false/&gt;
