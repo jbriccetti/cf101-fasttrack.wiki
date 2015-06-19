@@ -17,7 +17,7 @@ CF Lists
 <pre>
 &lt;!--- Make a List ---&gt; 
 &lt;cfset coldfusion_list = "Joe,Bob,Henry"&gt;
-</pre
+</pre>
 
 CF Array
 <pre>
