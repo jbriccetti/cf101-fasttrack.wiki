@@ -85,4 +85,10 @@ Else Statement
 &lt;/cfif&gt;
 </pre>
 
+Index Loop
+<pre>
+&lt;cfloop from="1" to="5" index="i"&gt;
+  		&lt;cfoutput&gt;[#i#]&lt;/cfoutput&gt;
+&lt;/cfloop&gt;
+</pre>
 control structures (ifs and loops)
