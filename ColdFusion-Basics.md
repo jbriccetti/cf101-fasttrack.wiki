@@ -42,18 +42,18 @@ CF Array
 
 Structures
 <pre>
-&lt;--- Create a Structure ---&gt;
-</pre
+&lt;!--- Create a Structure ---&gt;
+</pre>
 
 Queries
 <pre>
-&lt;--- make a query on the datasource ---&gt;
+&lt;!--- make a query on the datasource ---&gt;
 &lt;cfquery name="qdetails" datasource="cfartgallery"&gt;
 SELECT *
 FROM art
 &lt;/cfquery&gt;
 
-&lt;--- dump data to display ---&gt;
+&lt;!--- dump data to display ---&gt;
 &lt;cfdump var="#qdetails#" /&gt;
 </pre>
 
