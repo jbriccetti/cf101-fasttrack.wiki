@@ -13,9 +13,16 @@ CF Datatypes: CF is a typeless environment. This means datatypes are determined 
  
 The Four Main Data Types: lists, arrays, structures and queries
 
+CF Lists
+<pre>
+&lt;!--- Make a List ---&gt; 
+&lt;cfset coldfusion_list = "Joe,Bob,Henry"&gt;
+</pre
+
 CF Array
 <pre>
 &lt;!--- Make an array ---&gt; 
+
 &lt;cfset MyNewArray = ArrayNew(1)&gt;  
 &lt;!--- set some elements ---&gt;  
 &lt;cfset MyNewArray[1] = "element one"&gt;  
@@ -28,4 +35,7 @@ CF Array
 &lt;/cfoutput&gt;
 </pre>
 
+Structures
+
+Queries
 control structures (ifs and loops)
