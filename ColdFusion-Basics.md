@@ -61,10 +61,10 @@ FROM art
 Operation Values
 
 eq : equals  
-deq : does not equal 
-lt : less than
-lte : less than or equal to
-gt : greater than
+deq : does not equal   
+lt : less than  
+lte : less than or equal to  
+gt : greater than  
 gte : greater than or equal to
 
 control structures (ifs and loops)
