@@ -43,6 +43,7 @@ CF Array
 Structures
 <pre>
 &lt;!--- Create a Structure ---&gt;
+<cfset structName = StructNew()>
 </pre>
 
 Queries
@@ -53,8 +54,16 @@ SELECT *
 FROM art
 &lt;/cfquery&gt;
 
-&lt;!--- dump data to display ---&gt;
+&lt;!--- dump query to display ---&gt;
 &lt;cfdump var="#qdetails#" /&gt;
 </pre>
+
+Operation Values
+eq : equals
+deq : does not equal
+lt : less than
+lte : less than or equal to
+gt : greater than
+gte : greater than or equal to
 
 control structures (ifs and loops)
