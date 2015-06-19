@@ -9,6 +9,7 @@ Setting a variable in CFscript
 Cfdump (dump the cgi scope)
 <pre>&lt;cfdump var = "example"&gt;
 </pre>
-datatypes (cf is "typeless")
+CF Datatypes: CF is a typeless environment. This means datatypes are determined at runtime.
+ 
 lists, arrays, structures and queries
 control structures (ifs and loops)
