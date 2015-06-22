@@ -1,4 +1,5 @@
 CFC is in its most basic form, is a collection of functions and properties stored in a file. In a wide perspective, CFCs represent an attempt to bring ColdFusion closer to an Object Oriented Programming (OOP) language. ColdFusion is in no way an OOP language, but thanks in part to CFCs, it does boast some of the attributes that make OOP languages so popular. For instance, ColdFusion gives developers the ability to extend a piece of code to include items from another piece of code; it also gives us the ability to transplant and reuse code across a variety of systems and applications.
+
 CFCs are not your normal function inclusion pages. When you create a CFC, you gain access to many more features than you would if you created an include page that contained a bunch of functions. What exactly are these features and benefits?
 
 **Security:** You have the ability restrict access to your CFCs, and the methods within them, based on user roles and settings in your CF setup.
