@@ -27,3 +27,22 @@ Dumping A Database
 
 &lt;cfdump var="#qryArtists#"/&gt;
 </pre>
+
+Displaying a Queried Database
+<pre>
+&lt;cfoutput
+    query="query name" 
+    group="query column" 
+    groupCaseSensitive="yes|no" 
+    maxRows="maximum rows to display" 
+    startRow="start row"&gt;
+&lt;/cfoutput&gt;
+&lt;/cfoutput>
+
+&lt;cfloop  
+    query="query name" 
+    startRow="row number" 
+    endRow="row number"&gt;
+&lt;/cfoutput&gt;
+&lt;/cfloop&gt;
+</pre>
