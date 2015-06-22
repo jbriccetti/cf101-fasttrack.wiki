@@ -39,7 +39,13 @@ Example CFC
 &lt;/cfcomponent&gt;
 </pre>
 
+Instantiating CFCs
+&lt;!--- using the cfobject tag ---&gt;
+&lt;cfobject name="Employee" type="component" class="cfc.model.Employee"/&gt;
+
+&lt;!--- using the CreateObject function ---&gt;
+&lt;cfset Employee = CreateObject("component","cfc.model.Employee")/&gt;
 Calling Methods From a CFC
-<pre>
+&lt;pre&gt;
 &lt;cfset qryEmployee = Employee.getEmployee(url.emp_id)/&gt;
 </pre>
