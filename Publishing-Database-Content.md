@@ -45,4 +45,8 @@ Displaying a Queried Database
     endRow="row number"&gt;
 &lt;/cfoutput&gt;
 &lt;/cfloop&gt;
+
+&lt;cfoutput query="qryArtists" startrow="1" maxrows="5"&gt;
+  #Age#: #LastName#, #FirstName#
+&lt;/cfoutput&gt;
 </pre>
