@@ -21,7 +21,7 @@ Querying a Database Table
 Dumping A Database
 <pre>
 &lt;cfquery name="qryArtists" datasource="cfartgallery"&gt;
-  Select FirstName, LastName, Department, Email
+  Select FirstName, LastName, Age, Email
   From Artists
 &lt;/cfquery&gt;
 
@@ -30,22 +30,6 @@ Dumping A Database
 
 Displaying a Queried Database
 <pre>
-&lt;cfoutput
-    query="query name" 
-    group="query column" 
-    groupCaseSensitive="yes|no" 
-    maxRows="maximum rows to display" 
-    startRow="start row"&gt;
-&lt;/cfoutput&gt;
-&lt;/cfoutput>
-
-&lt;cfloop  
-    query="query name" 
-    startRow="row number" 
-    endRow="row number"&gt;
-&lt;/cfoutput&gt;
-&lt;/cfloop&gt;
-
 &lt;cfoutput query="qryArtists" startrow="1" maxrows="5"&gt;
   #Age#: #LastName#, #FirstName#
 &lt;/cfoutput&gt;
