@@ -4,6 +4,14 @@ A variable's scope is determined by its origin. The scope determines a number of
 
 | Scope         | Created By    |Visibility |
 | ------------- |:-------------:| -----:|
-|Variable| cfset | only during the execution of the template.|
-|URL| query string or HTTP GET| available for the current request. |
-|Form | from a form (HTTP POST)|available for the current request.|
+|Variable| cfset default | Only during the execution of the template.|
+|URL| Query string or HTTP GET| Available for the current request. |
+|Form | From a form (HTTP POST)|Available for the current request.|
+|CGI |Variables sent from the browser |Available for the current request|
+|Server|variables that are associated with the current ColdFusion server|Persists across requests, and is available until the server shuts down.|
+|Application|Shared amongst all connected clients for the current named application|Terminate on server shutdown|
+||||
+||||
+||||
+||||
+||||
