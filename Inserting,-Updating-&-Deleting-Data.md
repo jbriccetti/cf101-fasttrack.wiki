@@ -15,3 +15,11 @@ Values
 )
 &lt;/cfquery&gt;
 </pre>
+
+Deleting Data
+<pre>
+&lt;cfquery datasource="cfbookclub"
+Delete From App.Books
+ Where bookid = &lt;cfqueryparam cfsqltype="cf_sql_integer" value="#url.bookid#"/&gt;
+&lt;/cfquery&gt;
+</pre>
