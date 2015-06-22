@@ -31,3 +31,6 @@ Syntax
      
 &lt;/cfcomponent&gt;
 </pre>
+
+Calling Methods From a CFC
+&lt;cfset qryEmployee = Employee.getEmployee(url.emp_id)/&gt;
