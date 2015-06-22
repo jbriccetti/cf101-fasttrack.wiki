@@ -34,3 +34,26 @@ Displaying a Queried Database
   #Age#: #LastName#, #FirstName#
 &lt;/cfoutput&gt;
 </pre>
+
+cfqueryparam
+
+Verifies the data type of a query parameter and, for DBMSs that support bind variables, enables ColdFusion to use bind variables in the SQL statement. Bind variable usage enhances performance when executing a cfquery statement multiple times.
+
+This tag is nested within a cfquery tag, embedded in a query SQL statement. If you specify optional parameters, this tag performs data validation.
+
+Adobe recommends that you use the cfqueryparam tag within every cfquery tag, to help secure your databases from unauthorized users.
+<pre>
+&lt;cfquery  
+    name="query name" 
+    datasource="data source name" 
+    ...other attributes... &gt;
+    SQL STATEMENT column_name = 
+    &lt;cfqueryparam value="parameter value" 
+        cfsqltype="parameter type" 
+        list="yes|no" 
+        maxlength="maximum parameter length" 
+        null="yes|no" 
+        scale="number of decimal places" 
+        separator="separator character"&gt; 
+&lt;/cfquery&gt;
+</pre>
