@@ -16,31 +16,31 @@ Creating a search form
 </pre>
 
 Creating a Results Page
-<html> 
-<head> 
-    <title>Search Results</title> 
-</head> 
-<body> 
-<cfsearch  
+&lt;html&gt;
+&lt;head&gt; 
+    &lt;title&gt;Search Results&lt;/title&gt; 
+&lt;/head&gt;
+&lt;body&gt;
+&lt;cfsearch  
     name = "codecoll_results" 
     collection = "CodeColl" 
     criteria = "#Form.criteria#" 
     contextPassages = "1" 
     contextBytes = "300" 
-    maxrows = "100"> 
+    maxrows = "100"&gt; 
  
-<h2>Search Results</h2> 
-<cfoutput> 
+&lt;h2&gt;Search Results&lt;/h2&gt;
+&lt;cfoutput&gt;
 Your search returned #codecoll_results.RecordCount# file(s). 
-</cfoutput> 
+&lt;/cfoutput&gt; 
  
-<cfoutput query="codecoll_results"> 
-    <p> 
-    File: <a href="#URL#">#Key#</a><br> 
-    Document Title (if any): #Title#<br> 
-    Score: #Score#<br> 
-    Summary: #Summary#<br> 
-    Highlighted Summary: #context#</p> 
-</cfoutput> 
-</body> 
-</html>
+&lt;cfoutput query="codecoll_results"&gt; 
+    &lt;p&gt;
+    File: &lt;a href="#URL#"&gt;#Key#&lt;/a&gt;&lt;br&gt; 
+    Document Title (if any): #Title#&lt;br&gt; 
+    Score: #Score#&lt;br&gt; 
+    Summary: #Summary#&lt;br&gt; 
+    Highlighted Summary: #context#&lt;/p&gt;
+&lt;/cfoutput&gt; 
+&lt;/body&gt; 
+&lt;/html&gt;
