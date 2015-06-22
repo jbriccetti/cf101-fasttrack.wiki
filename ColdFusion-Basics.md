@@ -66,7 +66,7 @@ FROM art
 
 Operation Values
 
-|  Operation      | Syntax   |
+|  Syntax     | Operation   |
 | ------------- |:-------------:|
 |eq | equals|  
 |deq | does not equal |  
