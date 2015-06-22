@@ -65,13 +65,14 @@ FROM art
 </pre>
 
 Operation Values
-
-eq : equals  
-deq : does not equal   
-lt : less than  
-lte : less than or equal to  
-gt : greater than  
-gte : greater than or equal to
+|  Operation      | Syntax   |
+| ------------- |:-------------:|
+|eq | equals|  
+|deq | does not equal |  
+|lt | less than  |
+|lte | less than or equal to | 
+|gt | greater than  |
+|gte | greater than or equal to|
 
 If Loop
 <pre>
