@@ -16,5 +16,6 @@ Custom tag templates can contain any code that any other ColdFusion page can con
 
 
 Syntax
+<pre>
 &lt;cf_tagname&gt;
-
+</pre>
