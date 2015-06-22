@@ -33,4 +33,6 @@ Syntax
 </pre>
 
 Calling Methods From a CFC
+<pre>
 &lt;cfset qryEmployee = Employee.getEmployee(url.emp_id)/&gt;
+</pre>
