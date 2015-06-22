@@ -6,4 +6,4 @@ A variable's scope is determined by its origin. The scope determines a number of
 | ------------- |:-------------:| -----:|
 |Variable| cfset | only during the execution of the template.|
 |URL| query string or HTTP GET| available for the current request. |
-| zebra stripes | are neat      |    $1 |
+|Form | from a form (HTTP POST)|available for the current request.|
