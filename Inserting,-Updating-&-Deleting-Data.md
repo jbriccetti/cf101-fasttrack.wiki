@@ -17,6 +17,14 @@ Values
 </pre>
 
 Updating Data
+
+The following are the key differences between an update form and an insert form:
+
+An update form contains a reference to the primary key of the record that is being updated.
+A primary key is a fields in a database table that uniquely identifies each record. For example, in a table of artists names and addresses, only the Art_ID is unique to each record.
+An update form is populated with existing record data.
+The easiest way to designate the primary key in an update form is to include a hidden input field with the value of the primary key for the record you want to update. The hidden field indicates to ColdFusion which record to update.
+
 <pre>
 &lt;html&gt; 
 &lt;head&gt;
