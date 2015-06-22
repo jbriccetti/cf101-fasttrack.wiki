@@ -17,3 +17,13 @@ Querying a Database Table
     ... sql statement ...
 &lt;/cfquery&gt;
 </pre>
+
+Dumping A Database
+<pre>
+&lt;cfquery name="qryEmployees" datasource="cfdocexamples"&gt;
+Select FirstName, LastName, Department, Email
+  From Employees
+&lt;/cfquery&gt;
+
+&lt;cfdump var="#qryEmployees#"/&gt;
+</pre>
