@@ -42,8 +42,14 @@ CF Array
 
 Structures
 <pre>
+&lt;cfscript&gt;
 &lt;!--- Create a Structure ---&gt;
-<cfset structName = StructNew()>
+    structObj = structNew();
+&lt;!--- Insert new Name/Value to Structure ---&gt;
+    structObj.foo = "bar";
+    structObj['nom'] = "blah blah blah";
+    structInsert(structObj, "uuid", "abc123");
+&lt;/cfscript&gt;
 </pre>
 
 Queries
