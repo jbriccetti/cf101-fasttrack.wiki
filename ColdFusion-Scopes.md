@@ -4,6 +4,6 @@ A variable's scope is determined by its origin. The scope determines a number of
 
 | Scope         | Created By    |Visibility |
 | ------------- |:-------------:| -----:|
-|Variable   | cfset | only during the execution of the template.|
-| col 2 is      | centered      |   $12 |
+|Variable| cfset | only during the execution of the template.|
+|URL| query string or HTTP GET| available for the current request. |
 | zebra stripes | are neat      |    $1 |
