@@ -11,3 +11,23 @@ CFCs are not your normal function inclusion pages. When you create a CFC, you ga
 **Local Reusability:** Once a CFC method is invoked on a page, it's typically reusable throughout that page. There are some exceptions to this rule of thumb, but the potential for code reuse means you don't have to call the function multiple times on the same page.
 
 **Documentation:** CFCs can generate their very own documentation using the hint attributes in the cfcomponent and cffunction tags.
+
+Syntax
+<pre>
+&lt;cfcomponent 
+    displayname = "usually the name of the file" 
+    extends = "component name" 
+    hint = "some hint"
+    implements = "interface name"
+    namespace = "default service namespace" 
+    output = "no|yes" 
+    serializable = "yes|no"&gt;
+
+    &lt;cfset .../&gt; 
+
+    &lt;cffunction ...&gt; 
+        ... 
+    &lt;/cffunction&gt;  
+     
+&lt;/cfcomponent&gt;
+</pre>
