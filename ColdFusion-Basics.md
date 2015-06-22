@@ -65,6 +65,7 @@ FROM art
 </pre>
 
 Operation Values
+
 |  Operation      | Syntax   |
 | ------------- |:-------------:|
 |eq | equals|  
