@@ -4,6 +4,6 @@ A variable's scope is determined by its origin. The scope determines a number of
 
 | Scope         | Created By    | Visibility |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
+|Variable   | cfset | stuff |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
