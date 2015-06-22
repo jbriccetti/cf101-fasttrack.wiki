@@ -20,10 +20,10 @@ Querying a Database Table
 
 Dumping A Database
 <pre>
-&lt;cfquery name="qryEmployees" datasource="cfdocexamples"&gt;
+&lt;cfquery name="qryArtists" datasource="cfartgallery"&gt;
 Select FirstName, LastName, Department, Email
-  From Employees
+  From Artists
 &lt;/cfquery&gt;
 
-&lt;cfdump var="#qryEmployees#"/&gt;
+&lt;cfdump var="#qryArtists#"/&gt;
 </pre>
