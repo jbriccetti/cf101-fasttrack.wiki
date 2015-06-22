@@ -12,23 +12,30 @@ CFCs are not your normal function inclusion pages. When you create a CFC, you ga
 
 **Documentation:** CFCs can generate their very own documentation using the hint attributes in the cfcomponent and cffunction tags.
 
-Syntax
+
+Example CFC
 <pre>
-&lt;cfcomponent 
-    displayname = "usually the name of the file" 
-    extends = "component name" 
-    hint = "some hint"
-    implements = "interface name"
-    namespace = "default service namespace" 
-    output = "no|yes" 
-    serializable = "yes|no"&gt;
+&lt;cfcomponent displayname="Artists"&gt;
 
-    &lt;cfset .../&gt; 
-
-    &lt;cffunction ...&gt; 
-        ... 
-    &lt;/cffunction&gt;  
-     
+  &lt;cffunction name="getArtists" returntype="query" output="no"&gt;
+  
+    &lt;cfargument name="art_id" type="numeric" required="yes"/&gt;
+    
+    &lt;cfquery name="qryArtists" datasource="cfdocexamples"&gt;
+    Select art_id
+         , firstname
+         , lastname
+         , dept_id
+         , startdate
+         , salary 
+      From Artists
+     Where art_id = &lt;cfqueryparam cfsqltype="cf_sql_integer" value="#arguments.art_id#"/&gt;
+    &lt;/cfquery&gt;
+    
+    &lt;cfreturn qryArtists/&gt;
+  
+  &lt;cffunction&gt;
+    
 &lt;/cfcomponent&gt;
 </pre>
 
