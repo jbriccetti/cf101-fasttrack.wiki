@@ -4,14 +4,14 @@ A variable's scope is determined by its origin. The scope determines a number of
 
 | Scope         | Created By    |Visibility |
 | ------------- |:-------------:| -----:|
-|Variable| cfset default | Only during the execution of the template.|
+|Variable| Using cfset (default) | Only during the execution of the template.|
 |URL| Query string or HTTP GET| Available for the current request. |
 |Form | From a form (HTTP POST)|Available for the current request.|
 |CGI |Variables sent from the browser |Available for the current request|
-|Server|variables that are associated with the current ColdFusion server|Persists across requests, and is available until the server shuts down.|
+|Server|Variables that are associated with the current ColdFusion server|Persists across requests, and is available until the server shuts down.|
 |Application|Shared amongst all connected clients for the current named application|Terminate on server shutdown|
-||||
-||||
-||||
-||||
-||||
+|Session|Session variables to store a single visitor's data across requests|Only available to the current session or until server or application termination|
+|Request|Data that must be available for the duration of one HTTP request|Available during the current request|
+|Arguments|Variables passed in a call to a user-defined function or ColdFusion component method|Available during the current execution of a function|
+|Attributes|Variables passed in as attributes to a ColdFusion custom tag|Available to custom tags|
+|Local (function)|using the var keyword|Exist only while a function executes|
