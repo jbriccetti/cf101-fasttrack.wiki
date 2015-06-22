@@ -21,7 +21,7 @@ Querying a Database Table
 Dumping A Database
 <pre>
 &lt;cfquery name="qryArtists" datasource="cfartgallery"&gt;
-Select FirstName, LastName, Department, Email
+  Select FirstName, LastName, Department, Email
   From Artists
 &lt;/cfquery&gt;
 
