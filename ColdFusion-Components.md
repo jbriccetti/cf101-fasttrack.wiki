@@ -46,7 +46,10 @@ Instantiating CFCs
 
 &lt;!--- using the CreateObject function ---&gt;
 &lt;cfset Employee = CreateObject("component","cfc.model.Employee")/&gt;
+</pre>
+
 Calling Methods From a CFC
+<pre>
 &lt;pre&gt;
 &lt;cfset qryEmployee = Employee.getEmployee(url.emp_id)/&gt;
 </pre>
