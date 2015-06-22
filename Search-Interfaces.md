@@ -16,6 +16,7 @@ Creating a search form
 </pre>
 
 Creating a Results Page
+<pre>
 &lt;html&gt;
 &lt;head&gt; 
     &lt;title&gt;Search Results&lt;/title&gt; 
@@ -44,3 +45,4 @@ Your search returned #codecoll_results.RecordCount# file(s).
 &lt;/cfoutput&gt; 
 &lt;/body&gt; 
 &lt;/html&gt;
+</pre>
