@@ -40,6 +40,7 @@ Example CFC
 </pre>
 
 Instantiating CFCs
+<pre>
 &lt;!--- using the cfobject tag ---&gt;
 &lt;cfobject name="Employee" type="component" class="cfc.model.Employee"/&gt;
 
