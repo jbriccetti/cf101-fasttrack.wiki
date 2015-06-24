@@ -24,34 +24,38 @@ Creating a search form
 &lt;/html&gt;
 </pre>
 
-Creating a Results Page
+Creating A Results Page
 <pre>
+&lt;!--- validate parameters ---&gt;
+&lt;cfparam name="form.first_name" default="" /&gt;
+&lt;cfparam name="form.last_name" default="" /&gt;
+
+
+&lt;!--- query the database using passed search engine ---&gt;
+&lt;cfquery name="q" datasource="#dsn#" result="info"&gt;
+  SELECT *  
+  FROM employees 
+  &lt;!--- add where clause based on passed params ---&gt;
+  WHERE first_name LIKE '#form.first_name#%'
+  AND last_name LIKE '#form.last_name#%'
+&lt;/cfquery&gt;
+
+&lt;!doctype html&gt;
 &lt;html&gt;
-&lt;head&gt; 
-    &lt;title&gt;Search Results&lt;/title&gt; 
+&lt;head&gt;
+&lt;meta charset="UTF-8"&gt;
+&lt;title&gt;Search Results&lt;/title&gt;
 &lt;/head&gt;
+
 &lt;body&gt;
-&lt;cfsearch  
-    name = "codecoll_results" 
-    collection = "CodeColl" 
-    criteria = "#Form.criteria#" 
-    contextPassages = "1" 
-    contextBytes = "300" 
-    maxrows = "100"&gt; 
- 
-&lt;h2&gt;Search Results&lt;/h2&gt;
-&lt;cfoutput&gt;
-Your search returned #codecoll_results.RecordCount# file(s). 
-&lt;/cfoutput&gt; 
- 
-&lt;cfoutput query="codecoll_results"&gt; 
-    &lt;p&gt;
-    File: &lt;a href="#URL#"&gt;#Key#&lt;/a&gt;&lt;br&gt; 
-    Document Title (if any): #Title#&lt;br&gt; 
-    Score: #Score#&lt;br&gt; 
-    Summary: #Summary#&lt;br&gt; 
-    Highlighted Summary: #context#&lt;/p&gt;
-&lt;/cfoutput&gt; 
-&lt;/body&gt; 
+&lt;div class="container"&gt;
+&lt;cfdump var="#form#"/&gt;
+&lt;ol class="list-group"&gt;
+	&lt;cfoutput query="q" maxrows="100"&gt;
+            &lt;li class="list-group-item"&gt;&lt;a href="details.cfm?emp_no=#q.emp_no#"&gt;#last_name#, #first_name#&lt;/a&gt;&lt;/li&gt;
+    &lt;/cfoutput&gt;
+&lt;/ol&gt;
+&lt;/div&gt;
+&lt;/body&gt;
 &lt;/html&gt;
-</pre>
+</pre
