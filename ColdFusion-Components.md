@@ -50,3 +50,30 @@ Calling Methods From a CFC
 &lt;pre&gt;
 &lt;cfset qryArtists = Artists.getArtists(url.art_id)/&gt;
 </pre>
+
+Abstract Component 
+
+An Abstract Base Class in object oriented programming is a class that is meant to be extended by sub-classes but is never meant to be instantiated directly. The base class is designed to provide a common interface and set of core functionality to all of its sub-classes. Now, while an abstract base class is not meant to be instantiated directly, often times, it's constructor functionality is part of the core functionality that we want to make available to its sub-classes.
+
+<pre>
+&lt;cfcomponent displayname="Person" hint="I provide the abstract base functionality for Person." output="no"&gt;
+     
+  &lt;!--- private constructor  ---&gt;
+  &lt;cffunction name="Init" access="private" returntype="void" hint="I provide super-constructor functionality for the Person sub-classes." output="no"&gt;
+     
+    &lt;cfargument name="Name" type="string" required="true" hint="I am the name of this person."/&gt;
+     
+    &lt;!--- set up instance variables ---&gt;
+    &lt;cfset variables.Instance = { Name=arguments.Name } /&gt;
+     
+    &lt;!--- return void ---&gt;
+    &lt;cfreturn/&gt;
+
+  &lt;/cffunction&gt;
+     
+  &lt;cffunction name="GetName" access="public" returntype="string" hint="I return the person name." output="no"&gt;
+    &lt;cfreturn variables.Instance.Name /&gt;
+  &lt;/cffunction&gt;
+     
+&lt;/cfcomponent&gt;
+</pre>
