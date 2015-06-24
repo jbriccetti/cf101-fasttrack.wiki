@@ -77,7 +77,7 @@ Person.cfc
   &lt;/cffunction&gt;
      
 &lt;/cfcomponent&gt;
-&lt;/pre>
+</pre>
 
 GeneratedPerson.cfc
 <pre>
