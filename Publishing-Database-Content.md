@@ -57,3 +57,17 @@ Adobe recommends that you use the cfqueryparam tag within every cfquery tag, to 
         separator="separator character"&gt; 
 &lt;/cfquery&gt;
 </pre>
+
+cfparam
+
+Tests for the existence of a parameter (that is, a variable), validates its data, and, if a default value is not assigned, optionally provides one.
+
+<pre>
+&lt;cfparam  
+    name = "parameter name" 
+    default = "value" 
+    max = "value" 
+    min = "value" 
+    pattern = "regular expression" 
+    type = "data_type"&gt;
+</pre>
