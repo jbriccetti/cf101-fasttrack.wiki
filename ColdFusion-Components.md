@@ -55,6 +55,7 @@ Abstract Component
 
 An Abstract Base Class in object oriented programming is a class that is meant to be extended by sub-classes but is never meant to be instantiated directly. The base class is designed to provide a common interface and set of core functionality to all of its sub-classes. Now, while an abstract base class is not meant to be instantiated directly, often times, it's constructor functionality is part of the core functionality that we want to make available to its sub-classes.
 
+Person.cfc
 <pre>
 &lt;cfcomponent displayname="Person" hint="I provide the abstract base functionality for Person." output="no"&gt;
      
