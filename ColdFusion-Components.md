@@ -77,4 +77,30 @@ Person.cfc
   &lt;/cffunction&gt;
      
 &lt;/cfcomponent&gt;
+&lt;/pre>
+
+GeneratedPerson.cfc
+<pre>
+&lt;cfcomponent displayname="GeneratedPerson" extends="Person" hint="I am a gendered Person." output="no"&gt;
+
+  &lt;cffunction name="Init" access="public" returntype="any" hint="I return an initialized component." output="no"&gt;
+     
+    &lt;cfargument name="Name" type="string" required="true" hint="I am the name of this person."/&gt;
+    &lt;cfargument name="Gender" type="string" required="true" hint="I am the gender of this person."/&gt;
+     
+    &lt;!--- call base component constructor ---&gt;
+    &lt;cfset super.Init(arguments.Name)/&gt;
+     
+    &lt;!--- set up instance variables ---&gt;
+    &lt;cfset variables.Instance.Gender = arguments.Gender/&gt;
+     
+    &lt;!--- return this reference ---&gt;
+    &lt;cfreturn this/&gt;
+
+  &lt;/cffunction&gt;
+
+  &lt;cffunction name="GetGender" access="public" returntype="string" hint="I return the person gender." output="no"&gt;
+    &lt;cfreturn variables.Instance.Gender/&gt;
+  &lt;/cffunction&gt;
+  &lt;/cfcomponent&gt;
 </pre>
