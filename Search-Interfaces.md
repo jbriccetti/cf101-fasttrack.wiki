@@ -1,10 +1,12 @@
 Creating a search form
 <pre>
-&lt;!doctype html&gt;
 &lt;html&gt;
 &lt;head&gt;
 &lt;meta charset="UTF-8"&gt;
-&lt;title>Search Page</title&gt;
+&lt;title>Search Page&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
 &lt;div class="container"&gt;
 	&lt;form method="post" action="search-results.cfm"&gt;
       &lt;div class="form-group"&gt;
@@ -12,9 +14,9 @@ Creating a search form
         &lt;input name="last_name" type="text" class="form-control" id="exampleInputEmail1"&gt;
       &lt;/div&gt;
       &lt;div class="form-group"&gt;
-        &lt;label for="exampleInputPassword1">First Name&lt;/label&gt;
+        &lt;label for="exampleInputPassword1"&gt;First Name&lt;/label&gt;
         &lt;input name="first_name" type="text" class="form-control" id="exampleInputPassword1"&gt;
-      &lt;/div>
+      &lt;/div&gt;
       &lt;button type="submit" class="btn btn-default"&gt;Submit&lt;/button&gt;
     &lt;/form&gt;
 &lt;/div&gt;
