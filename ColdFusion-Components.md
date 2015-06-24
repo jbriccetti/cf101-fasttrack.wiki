@@ -25,9 +25,6 @@ Example CFC
     Select art_id
          , firstname
          , lastname
-         , dept_id
-         , startdate
-         , salary 
       From Artists
      Where art_id = &lt;cfqueryparam cfsqltype="cf_sql_integer" value="#arguments.art_id#"/&gt;
     &lt;/cfquery&gt;
