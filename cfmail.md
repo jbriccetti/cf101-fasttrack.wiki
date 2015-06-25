@@ -13,14 +13,12 @@
 &lt;/cfif&gt; 
 &lt;p&gt;
 &lt;form action = "cfmail.cfm" method="POST"&gt; 
-<pre>
     TO: &lt;input type = "Text" name = "MailTo"&gt; 
     FROM: &lt;input type = "Text" name = "MailFrom"&gt; 
     SUBJECT:     &lt;input type = "Text" name = "Subject"&gt; 
     &lt;hr&gt; 
     MESSAGE BODY: 
     &lt;textarea name ="body" cols="40" rows="5" wrap="virtual"&gt;&lt;/textarea&gt; 
-    </pre> 
     &lt;!--- Establish required fields. ---&gt;
     &lt;input type = "hidden" name = "MailTo_required" value = "You must enter a recipient"&gt; 
     &lt;input type = "hidden" name = "MailFrom_required" value = "You must enter a sender"&gt; 
