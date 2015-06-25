@@ -1,3 +1,5 @@
+Sends an e-mail message that optionally contains query output, using an SMTP server.
+
 <pre> 
 &lt;cfif IsDefined("form.mailto")&gt;
     &lt;cfif form.mailto is not "" AND form.mailfrom is not "" AND form.Subject is not ""&gt;
