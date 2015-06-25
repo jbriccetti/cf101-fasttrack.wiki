@@ -9,6 +9,10 @@ Setting a variable in CFscript
 Cfdump (dump the cgi scope)
 <pre>&lt;cfdump var = "example"&gt;
 </pre>
+
+Commenting In Cold Fusion
+<pre>&lt;!--- Comments look like this ---&gt;</pre>
+
 CF Datatypes: CF is a typeless environment. This means datatypes are determined at runtime.
  
 The Four Main Data Types: lists, arrays, structures and queries
